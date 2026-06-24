@@ -2,8 +2,10 @@
 
 Two-line statusline:
 
+![statusline screenshot](docs/statusline.png)
+
 ```
-Opus 4.8 (1M context) | [████░░░░░░░░] ctx:7% | 1h20m | 5h:11% ↻4:20PM | 7d:1% ↻Jul1·4AM | caveman
+Opus 4.8 (1M context) | [███░░░░░░░░░] ctx:33% | 1h20m | 5h:11% ↻4:20PM | 7d:1% ↻Jul1·4AM | caveman
 project:/path/to/your/project
 ```
 
